@@ -2,6 +2,9 @@
 
 Chippeggio is a locally-running chiptune synthesizer keyboard that runs in the browser. It has two modes you switch between with a tab: an 8-bit (NES) mode and a 16-bit (SNES) mode. You play it with your computer keyboard or by clicking the on-screen keys. It is built with plain HTML, CSS, and JavaScript on the Web Audio API, with no build step, no dependencies, and no network access.
 
+## Maintenance
+Chipeggio is currently archived, I am not planning to make any changes to it.
+
 ## How It Works
 
 1. Pick an era with the **8-BIT / 16-BIT** tab. Only the active mode makes sound; the other one is paused.
